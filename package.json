@@ -1,0 +1,31 @@
+{
+  "name": "project1",
+  "version": "1.0.0",
+  "description": "learn a backend",
+  "homepage": "https://github.com/seifeddinalaabed-prog/project1#readme",
+  "bugs": {
+    "url": "https://github.com/seifeddinalaabed-prog/project1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/seifeddinalaabed-prog/project1.git"
+  },
+  "license": "ISC",
+  "author": "seif",
+  "main": "Backend/src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node Backend/src/index.js",
+    "dev": "nodemon Backend/src/index.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.1",
+    "nodemon": "^3.1.14"
+  },
+  "allowScripts": {
+    "bcrypt@6.0.0": true
+  }
+}
